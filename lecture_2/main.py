@@ -13,7 +13,6 @@ def generate_profile(age):
     else:  # 20 or older
         return "Adult"
 
-
 def run_mini_profile_generator():
     """
     Gathers user data, calculates age, collects hobbies, and displays the final profile.
